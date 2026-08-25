@@ -24,3 +24,21 @@
 3. **Settings → Pages → Deploy from a branch**에서 배포 브랜치의 `/root`를 선택합니다.
 
 외부 라이브러리와 빌드 과정은 필요하지 않습니다.
+
+## 폴더 구조
+
+```text
+teacher-random-wheel/
+├─ .gitignore
+├─ index.html
+├─ README.md
+└─ assets/
+   ├─ css/
+   │  └─ style.css
+   └─ js/
+      └─ app.js
+```
+
+- `index.html`: GitHub Pages 진입점과 화면 구조
+- `assets/css/style.css`: 반응형 화면 스타일
+- `assets/js/app.js`: 추첨·저장·효과음·접근성 동작
